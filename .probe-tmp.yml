@@ -1,0 +1,2 @@
+probe: ${{ github.sha }}
+plain: ok
